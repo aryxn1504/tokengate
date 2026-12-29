@@ -1,5 +1,7 @@
 # TokenGate — LLM Gateway with Semantic Caching & Failover
 
+![TokenGate Demo](assets/demo.gif)
+
 An **OpenAI-compatible (`/v1/chat/completions`) Python + FastAPI LLM gateway** featuring **semantic cosine caching**, **prompt-injection & PII redaction guardrails**, **per-tenant sliding-window RPM & token budgets**, and **automatic provider failover (`groq` → `gemini` → `local-fallback`)**.
 
 ## Architecture
